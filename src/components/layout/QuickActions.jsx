@@ -1,15 +1,18 @@
 import React from 'react';
-import { Link } from 'react-router-dom';
-import { UtensilsCrossed, MapPin, MessageCircle } from 'lucide-react';
+import { Link, useLocation } from 'react-router-dom';
+import { Home, UtensilsCrossed, MapPin, MessageCircle } from 'lucide-react';
 import business from '../../data/business.json';
 import { getGeneralWhatsAppUrl } from '../../utils/whatsapp';
 
 /**
- * Compact mobile bottom action bar (<= 767px) and discreet desktop floating WhatsApp button.
- * Only one floating control is visible per screen size to avoid overlapping content.
+ * Compact mobile bottom navigation (<= 767px) with 4 tabs (Home, Menu, Directions, WhatsApp)
+ * and discreet desktop floating WhatsApp button.
  */
 export default function QuickActions() {
+  const location = useLocation();
   const directionsUrl = business.maps.verifiedPinUrl || business.maps.directionsUrl;
+  const isHome = location.pathname === '/';
+  const isMenu = location.pathname === '/menu';
 
   return (
     <>
@@ -23,9 +26,21 @@ export default function QuickActions() {
         <MessageCircle size={22} aria-hidden="true" />
       </a>
 
-      <nav className="mobile-quick-bar" aria-label="Quick actions">
-        <Link to="/menu" className="mobile-quick-bar__item">
-          <UtensilsCrossed size={18} aria-hidden="true" />
+      <nav className="mobile-quick-bar" aria-label="Mobile bottom navigation">
+        <Link
+          to="/"
+          className={`mobile-quick-bar__item${isHome ? ' is-active' : ''}`}
+          aria-current={isHome ? 'page' : undefined}
+        >
+          <Home size={19} aria-hidden="true" />
+          <span>Home</span>
+        </Link>
+        <Link
+          to="/menu"
+          className={`mobile-quick-bar__item${isMenu ? ' is-active' : ''}`}
+          aria-current={isMenu ? 'page' : undefined}
+        >
+          <UtensilsCrossed size={19} aria-hidden="true" />
           <span>Menu</span>
         </Link>
         <a
@@ -34,7 +49,7 @@ export default function QuickActions() {
           rel="noopener noreferrer"
           className="mobile-quick-bar__item"
         >
-          <MapPin size={18} aria-hidden="true" />
+          <MapPin size={19} aria-hidden="true" />
           <span>Directions</span>
         </a>
         <a
@@ -43,7 +58,7 @@ export default function QuickActions() {
           rel="noopener noreferrer"
           className="mobile-quick-bar__item mobile-quick-bar__item--accent"
         >
-          <MessageCircle size={18} aria-hidden="true" />
+          <MessageCircle size={19} aria-hidden="true" />
           <span>WhatsApp</span>
         </a>
       </nav>

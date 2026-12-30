@@ -10,6 +10,7 @@ import SeasonalOffers from '../components/home/SeasonalOffers';
 import Celebrations from '../components/home/Celebrations';
 import GallerySection from '../components/home/GallerySection';
 import LocationContact from '../components/home/LocationContact';
+import MobileHeritageHome from '../components/home/MobileHeritageHome';
 import StructuredData from '../components/shared/StructuredData';
 
 gsap.registerPlugin(ScrollTrigger);
@@ -72,14 +73,19 @@ export default function Home() {
   return (
     <div ref={pageRef}>
       <StructuredData />
-      <HeroSection />
-      <FoodDiscovery />
-      <VillageFavourites />
-      <OurVillage />
-      <SeasonalOffers />
-      <Celebrations />
-      <GallerySection />
-      <LocationContact />
+      <div className="mobile-only">
+        <MobileHeritageHome />
+      </div>
+      <div className="desktop-only">
+        <HeroSection />
+        <FoodDiscovery />
+        <VillageFavourites />
+        <OurVillage />
+        <SeasonalOffers />
+        <Celebrations />
+        <GallerySection />
+        <LocationContact />
+      </div>
     </div>
   );
 }

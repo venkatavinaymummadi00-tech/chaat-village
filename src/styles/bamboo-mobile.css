@@ -1,0 +1,1024 @@
+/* ==========================================================================
+   Bamboo Heritage Mobile Theme (<= 767px)
+   Desktop (>= 768px) remains completely preserved.
+   Palette:
+     Charcoal Brown:    #1F140E
+     Wood Brown:        #4A2B1B
+     Terracotta Orange: #D4571A
+     Warm Cream:        #F8EBD6
+     Warm Amber:        #F5B447
+     Fresh Green:       #3E7D3A
+   ========================================================================== */
+
+.mobile-only {
+  display: none;
+}
+
+.desktop-only {
+  display: block;
+}
+
+.site-header__location {
+  display: none;
+}
+
+@media (max-width: 767px) {
+  :root {
+    --bh-charcoal: #1F140E;
+    --bh-wood: #4A2B1B;
+    --bh-terracotta: #D4571A;
+    --bh-cream: #F8EBD6;
+    --bh-cream-card: #FFF6E8;
+    --bh-amber: #F5B447;
+    --bh-green: #3E7D3A;
+    --bh-border: rgba(74, 43, 27, 0.14);
+    --bh-shadow: 0 4px 14px rgba(31, 20, 14, 0.08);
+    --bh-font-serif: 'Playfair Display', Georgia, serif;
+    --bh-font-body: 'Inter', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --header-height: 62px;
+  }
+
+  .mobile-only {
+    display: block;
+  }
+
+  .desktop-only {
+    display: none;
+  }
+
+  body {
+    background-color: var(--bh-cream);
+    color: var(--bh-charcoal);
+    font-family: var(--bh-font-body);
+    padding-bottom: calc(64px + env(safe-area-inset-bottom, 0px));
+    overflow-x: hidden;
+  }
+
+  /* ---- Mobile Sticky Header ---- */
+  .site-header {
+    background-color: var(--bh-cream);
+    border-bottom: 1px solid var(--bh-border);
+    box-shadow: 0 2px 10px rgba(31, 20, 14, 0.07);
+    height: var(--header-height);
+  }
+
+  .site-header__inner {
+    padding-inline: 14px;
+    gap: 8px;
+  }
+
+  .brand-mark__logo {
+    height: 44px;
+  }
+
+  .site-header__location {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    min-width: 0;
+    flex: 1 1 auto;
+    justify-content: center;
+    font-family: var(--bh-font-body);
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--bh-wood);
+    text-decoration: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .site-header__location svg {
+    color: var(--bh-terracotta);
+    flex-shrink: 0;
+  }
+
+  .nav-toggle {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    border: 1px solid var(--bh-border);
+    background-color: var(--bh-cream-card);
+    color: var(--bh-charcoal);
+    flex-shrink: 0;
+  }
+
+  .mobile-menu {
+    background-color: var(--bh-cream);
+    padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .mobile-menu__link {
+    background-color: var(--bh-cream-card);
+    color: var(--bh-wood);
+    border: 1px solid var(--bh-border);
+    border-radius: 12px;
+    min-height: 46px;
+  }
+
+  .mobile-menu__link.is-active,
+  .mobile-menu__link:hover {
+    background-color: var(--bh-terracotta);
+    color: #FFFFFF;
+    border-color: var(--bh-terracotta);
+  }
+
+  .mobile-menu .btn--primary {
+    background-color: var(--bh-terracotta);
+    color: #FFFFFF;
+    border-radius: 12px;
+    min-height: 46px;
+  }
+
+  /* ---- Mobile Heritage Home ---- */
+  .bh-home {
+    background-color: var(--bh-cream);
+    padding-bottom: 18px;
+  }
+
+  .bh-section {
+    padding-inline: 14px;
+    margin-top: 16px;
+  }
+
+  .bh-section--bleed {
+    padding-inline: 0;
+  }
+
+  .bh-section__head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+
+  .bh-section--bleed .bh-section__head {
+    padding-inline: 14px;
+  }
+
+  .bh-heading {
+    margin: 0;
+    font-family: var(--bh-font-serif);
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.22;
+    color: var(--bh-charcoal);
+  }
+
+  .bh-section__link {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--bh-terracotta);
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  /* ---- Hero ---- */
+  .bh-hero {
+    position: relative;
+    min-height: 272px;
+    display: flex;
+    align-items: flex-end;
+    overflow: hidden;
+    background-color: var(--bh-charcoal);
+    padding: 20px 14px 20px;
+  }
+
+  .bh-hero__bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+  }
+
+  .bh-hero__overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      115deg,
+      rgba(31, 20, 14, 0.90) 0%,
+      rgba(31, 20, 14, 0.72) 56%,
+      rgba(31, 20, 14, 0.42) 100%
+    );
+  }
+
+  .bh-hero__content {
+    position: relative;
+    z-index: 2;
+    max-width: 72%;
+  }
+
+  .bh-hero__title {
+    margin: 0;
+    font-family: var(--bh-font-serif);
+    font-size: clamp(28px, 8vw, 33px);
+    font-weight: 800;
+    line-height: 1.1;
+    color: var(--bh-cream);
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  }
+
+  .bh-hero__subtitle {
+    margin: 8px 0 14px;
+    font-family: var(--bh-font-body);
+    font-size: 13.5px;
+    line-height: 1.4;
+    font-weight: 400;
+    color: rgba(248, 235, 214, 0.92);
+  }
+
+  .bh-hero__actions {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .bh-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 40px;
+    padding: 0 14px;
+    border-radius: 10px;
+    font-family: var(--bh-font-body);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    border: 1.5px solid transparent;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+
+  .bh-btn--primary {
+    background-color: var(--bh-terracotta);
+    color: #FFFFFF;
+    box-shadow: 0 4px 12px rgba(212, 87, 26, 0.35);
+  }
+
+  .bh-btn--outline {
+    background-color: rgba(31, 20, 14, 0.55);
+    color: var(--bh-cream);
+    border-color: rgba(245, 180, 71, 0.7);
+    backdrop-filter: blur(4px);
+    min-height: 36px;
+    font-size: 12px;
+    padding: 0 12px;
+  }
+
+  .bh-hero__food-accent {
+    position: absolute;
+    right: -8px;
+    bottom: 12px;
+    z-index: 2;
+    width: 118px;
+    height: 108px;
+    pointer-events: none;
+  }
+
+  .bh-hero__dish {
+    position: absolute;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2.5px solid var(--bh-amber);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.42);
+  }
+
+  .bh-hero__dish--main {
+    width: 86px;
+    height: 86px;
+    right: 6px;
+    bottom: 0;
+  }
+
+  .bh-hero__dish--sub {
+    width: 58px;
+    height: 58px;
+    left: 0;
+    top: 0;
+  }
+
+  /* ---- Quick Action Cards ---- */
+  .bh-quick-actions-wrap {
+    margin-top: 14px;
+  }
+
+  .bh-quick-actions {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  .bh-action-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 76px;
+    padding: 10px 6px;
+    background-color: var(--bh-cream-card);
+    border: 1px solid var(--bh-border);
+    border-radius: 14px;
+    box-shadow: var(--bh-shadow);
+    text-decoration: none;
+    color: var(--bh-charcoal);
+  }
+
+  .bh-action-card__icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(212, 87, 26, 0.12);
+    color: var(--bh-terracotta);
+  }
+
+  .bh-action-card__icon--brand,
+  .bh-action-card__icon--call {
+    background-color: transparent;
+    width: 38px;
+    height: 38px;
+  }
+
+  .bh-action-card__icon--brand svg,
+  .bh-action-card__icon--call svg {
+    width: 34px;
+    height: 34px;
+    display: block;
+    filter: drop-shadow(0 2px 4px rgba(31, 20, 14, 0.14));
+  }
+
+  .bh-action-card__label {
+    font-size: 12.5px;
+    font-weight: 600;
+    color: var(--bh-charcoal);
+  }
+
+  /* ---- Restaurant Info Card ---- */
+  .bh-info-card {
+    background-color: var(--bh-cream-card);
+    border: 1px solid var(--bh-border);
+    border-radius: 14px;
+    box-shadow: var(--bh-shadow);
+    overflow: hidden;
+  }
+
+  .bh-info-row {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 13px 14px;
+    text-decoration: none;
+    color: inherit;
+  }
+
+  .bh-info-row__icon {
+    width: 34px;
+    height: 34px;
+    border-radius: 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(74, 43, 27, 0.08);
+    color: var(--bh-terracotta);
+    flex-shrink: 0;
+  }
+
+  .bh-info-row__body {
+    flex: 1 1 auto;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .bh-info-row__head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .bh-info-row__label {
+    font-size: 12px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--bh-wood);
+  }
+
+  .bh-info-row__value {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--bh-charcoal);
+  }
+
+  .bh-info-row__meta,
+  .bh-info-row__hours {
+    font-size: 12.5px;
+    color: #5C4332;
+    line-height: 1.4;
+  }
+
+  .bh-info-row__arrow {
+    color: var(--bh-terracotta);
+    align-self: center;
+    flex-shrink: 0;
+  }
+
+  .bh-info-divider {
+    height: 1px;
+    background-color: var(--bh-border);
+    margin-inline: 14px;
+  }
+
+  .bh-status-pill {
+    font-size: 11px;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    line-height: 1.3;
+  }
+
+  .bh-status-pill--open {
+    background-color: rgba(62, 125, 58, 0.14);
+    color: var(--bh-green);
+  }
+
+  .bh-status-pill--closed {
+    background-color: rgba(212, 87, 26, 0.14);
+    color: var(--bh-terracotta);
+  }
+
+  /* ---- Menu Search ---- */
+  .bh-search-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--bh-cream-card);
+    border: 1.5px solid var(--bh-border);
+    border-radius: 14px;
+    padding: 4px 6px 4px 12px;
+    box-shadow: var(--bh-shadow);
+  }
+
+  .bh-search-bar__icon {
+    color: var(--bh-wood);
+    flex-shrink: 0;
+  }
+
+  .bh-search-bar__input {
+    flex: 1 1 auto;
+    min-width: 0;
+    height: 40px;
+    border: 0;
+    background: transparent;
+    color: var(--bh-charcoal);
+    font-family: var(--bh-font-body);
+    font-size: 14px;
+    outline: none;
+  }
+
+  .bh-search-bar__input::placeholder {
+    color: #846955;
+  }
+
+  .bh-search-bar__input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    display: none;
+  }
+
+  .bh-search-bar__clear,
+  .bh-search-bar__filter {
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    border: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    flex-shrink: 0;
+  }
+
+  .bh-search-bar__clear {
+    background: transparent;
+    color: var(--bh-wood);
+  }
+
+  .bh-search-bar__filter {
+    background-color: var(--bh-wood);
+    color: var(--bh-cream);
+  }
+
+  .bh-search-bar__filter.is-active {
+    background-color: var(--bh-terracotta);
+    color: #FFFFFF;
+  }
+
+  .bh-filter-chips {
+    display: flex;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .bh-chip {
+    min-height: 34px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: 1px solid var(--bh-border);
+    background-color: var(--bh-cream-card);
+    color: var(--bh-wood);
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .bh-chip.is-active {
+    background-color: var(--bh-terracotta);
+    border-color: var(--bh-terracotta);
+    color: #FFFFFF;
+  }
+
+  .bh-search-results {
+    margin-top: 10px;
+    background-color: var(--bh-cream-card);
+    border: 1px solid var(--bh-border);
+    border-radius: 14px;
+    padding: 10px 12px;
+    box-shadow: var(--bh-shadow);
+  }
+
+  .bh-search-results__head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--bh-wood);
+    margin-bottom: 8px;
+  }
+
+  .bh-text-btn {
+    background: none;
+    border: 0;
+    color: var(--bh-terracotta);
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    padding: 0;
+  }
+
+  .bh-empty-state {
+    text-align: center;
+    padding: 14px 8px;
+    font-size: 14px;
+    color: var(--bh-wood);
+  }
+
+  .bh-empty-state p {
+    margin: 0 0 10px;
+  }
+
+  .bh-result-list {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .bh-result-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 0;
+    border-top: 1px solid var(--bh-border);
+  }
+
+  .bh-result-item__img {
+    width: 56px;
+    height: 42px;
+    border-radius: 8px;
+    object-fit: cover;
+    flex-shrink: 0;
+  }
+
+  .bh-result-item__body {
+    flex: 1 1 auto;
+    min-width: 0;
+  }
+
+  .bh-result-item__title {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--bh-charcoal);
+  }
+
+  .bh-result-item__price {
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--bh-terracotta);
+  }
+
+  .bh-result-item__wa {
+    width: 34px;
+    height: 34px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(62, 125, 58, 0.12);
+    color: var(--bh-green);
+    flex-shrink: 0;
+  }
+
+  .bh-see-all-link {
+    display: block;
+    text-align: center;
+    padding-top: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--bh-terracotta);
+    text-decoration: none;
+  }
+
+  /* ---- Browse by Category ---- */
+  .bh-category-row {
+    display: flex;
+    gap: 10px;
+    overflow-x: auto;
+    padding: 2px 14px 8px;
+    scroll-snap-type: x proximity;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .bh-category-row::-webkit-scrollbar {
+    display: none;
+  }
+
+  .bh-cat-card {
+    flex: 0 0 84px;
+    scroll-snap-align: start;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 7px;
+    padding: 10px 6px;
+    background-color: var(--bh-cream-card);
+    border: 1px solid var(--bh-border);
+    border-radius: 14px;
+    box-shadow: var(--bh-shadow);
+    text-decoration: none;
+    color: var(--bh-charcoal);
+  }
+
+  .bh-cat-card__thumb {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--bh-amber);
+    flex-shrink: 0;
+  }
+
+  .bh-cat-card__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .bh-cat-card__label {
+    font-size: 11.5px;
+    font-weight: 600;
+    line-height: 1.25;
+    text-align: center;
+    color: var(--bh-charcoal);
+  }
+
+  /* ---- Popular at Chaat Village ---- */
+  .bh-popular-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 11px;
+  }
+
+  .bh-food-card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bh-cream-card);
+    border: 1px solid var(--bh-border);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--bh-shadow);
+    text-decoration: none;
+    color: var(--bh-charcoal);
+  }
+
+  .bh-food-card__media {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+    background-color: #EFE1C8;
+  }
+
+  .bh-food-card__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .bh-food-card__body {
+    padding: 9px 10px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .bh-food-card__meta {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    min-width: 0;
+  }
+
+  .bh-food-card__name {
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 700;
+    line-height: 1.25;
+    color: var(--bh-charcoal);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .bh-food-card__price {
+    font-size: 13.5px;
+    font-weight: 700;
+    color: var(--bh-terracotta);
+  }
+
+  /* ---- Our Village Ambience ---- */
+  .bh-ambience-track {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 2px 14px 4px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .bh-ambience-track::-webkit-scrollbar {
+    display: none;
+  }
+
+  .bh-ambience-card {
+    position: relative;
+    flex: 0 0 86%;
+    scroll-snap-align: start;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 0;
+    padding: 0;
+    background: var(--bh-charcoal);
+    box-shadow: var(--bh-shadow);
+    cursor: pointer;
+    aspect-ratio: 16 / 10;
+  }
+
+  .bh-ambience-card__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+
+  .bh-ambience-card__caption {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 18px 12px 10px;
+    background: linear-gradient(to top, rgba(31, 20, 14, 0.85), transparent);
+    color: var(--bh-cream);
+    font-size: 12.5px;
+    font-weight: 600;
+    text-align: left;
+  }
+
+  .bh-dots {
+    display: flex;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 10px;
+  }
+
+  .bh-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 999px;
+    border: 0;
+    padding: 0;
+    background-color: rgba(74, 43, 27, 0.25);
+    cursor: pointer;
+    transition: width 0.2s ease, background-color 0.2s ease;
+  }
+
+  .bh-dot.is-active {
+    width: 22px;
+    background-color: var(--bh-terracotta);
+  }
+
+  /* ---- Mobile Menu Page Bamboo Heritage Theme ---- */
+  .menu-intro {
+    background-color: var(--bh-cream);
+    border-bottom: 1px solid var(--bh-border);
+    padding-block: 24px 18px;
+  }
+
+  .menu-intro .heading-display {
+    font-family: var(--bh-font-serif);
+    font-size: 28px;
+    color: var(--bh-charcoal);
+  }
+
+  .menu-controls {
+    background-color: var(--bh-cream);
+    border-bottom: 1px solid var(--bh-border);
+  }
+
+  .menu-content {
+    background-color: var(--bh-cream);
+    padding-top: 16px;
+    padding-bottom: 28px;
+  }
+
+  .menu-group__title {
+    font-family: var(--bh-font-serif);
+    font-size: 22px;
+    color: var(--bh-charcoal);
+  }
+
+  .menu-item {
+    border-bottom-color: var(--bh-border);
+  }
+
+  .menu-item__name {
+    font-size: 14.5px;
+    color: var(--bh-charcoal);
+  }
+
+  .menu-item__price {
+    color: var(--bh-terracotta);
+  }
+
+  .menu-item__thumb {
+    border-color: var(--bh-border);
+    border-radius: 10px;
+  }
+
+  .category-tab.is-active,
+  .filter-btn.is-active {
+    background-color: var(--bh-terracotta);
+    border-color: var(--bh-terracotta);
+    color: #FFFFFF;
+  }
+
+  /* ---- Dark Wood-Brown Footer ---- */
+  .site-footer {
+    background-color: var(--bh-wood);
+    color: var(--bh-cream);
+    border-top: 3px solid var(--bh-terracotta);
+    padding-top: 28px;
+    padding-bottom: calc(28px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .site-footer .footer-grid {
+    gap: 20px;
+  }
+
+  .site-footer .footer-col__title {
+    color: var(--bh-amber);
+    font-family: var(--bh-font-serif);
+    font-size: 17px;
+  }
+
+  .site-footer .footer-brand__tagline {
+    color: var(--bh-amber);
+  }
+
+  .site-footer .footer-brand__desc,
+  .site-footer .footer-info,
+  .site-footer .footer-links a,
+  .site-footer .footer-bottom,
+  .site-footer .footer-platforms {
+    color: rgba(248, 235, 214, 0.88);
+  }
+
+  .site-footer .footer-info a {
+    color: var(--bh-cream);
+    text-decoration: underline;
+    text-decoration-color: rgba(245, 180, 71, 0.55);
+  }
+
+  .site-footer .footer-bottom {
+    border-top-color: rgba(248, 235, 214, 0.16);
+  }
+
+  .site-footer .brand-mark__logo {
+    height: 48px;
+    background-color: var(--bh-cream);
+    border-radius: 8px;
+    padding: 3px 6px;
+    mix-blend-mode: normal;
+  }
+
+  /* ---- Fixed 4-Tab Mobile Bottom Navigation ---- */
+  .mobile-quick-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 98;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    background-color: var(--bh-charcoal);
+    border-top: 1px solid rgba(248, 235, 214, 0.12);
+    box-shadow: 0 -4px 16px rgba(31, 20, 14, 0.25);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .mobile-quick-bar__item {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    min-height: 56px;
+    padding: 6px 2px;
+    font-family: var(--bh-font-body);
+    font-size: 11px;
+    font-weight: 600;
+    color: rgba(248, 235, 214, 0.86);
+    text-decoration: none;
+    background: transparent;
+  }
+
+  .mobile-quick-bar__item.is-active {
+    color: #FFFFFF;
+  }
+
+  .mobile-quick-bar__item.is-active::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 20%;
+    right: 20%;
+    height: 3px;
+    border-radius: 0 0 4px 4px;
+    background-color: var(--bh-terracotta);
+  }
+
+  .mobile-quick-bar__item.is-active svg {
+    color: var(--bh-terracotta);
+  }
+
+  .mobile-quick-bar__item--accent {
+    background-color: transparent;
+    color: rgba(248, 235, 214, 0.92);
+  }
+
+  .mobile-quick-bar__item--accent svg {
+    color: #7AD674;
+  }
+}
+
+/* Very small phone safeguard (320px) */
+@media (max-width: 350px) {
+  .bh-hero__food-accent {
+    display: none;
+  }
+
+  .bh-hero__content {
+    max-width: 100%;
+  }
+
+  .bh-popular-grid {
+    gap: 8px;
+  }
+}

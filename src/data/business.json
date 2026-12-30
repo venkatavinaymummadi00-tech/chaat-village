@@ -42,9 +42,11 @@
     }
   ],
   "maps": {
-    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Chaat+Village+SG+Enclave+2-761%2F2+above+Union+Bank+Dwaraka+Nagar+Kaviraj+Nagar+Khammam+507002",
-    "verifiedPinUrl": "",
-    "note": "Address-based Google Maps search link used until the owner supplies the verified Google Business Profile pin."
+    "directionsUrl": "https://www.google.com/maps?q=17.247272,80.165511",
+    "verifiedPinUrl": "https://www.google.com/maps?q=17.247272,80.165511",
+    "latitude": 17.247272,
+    "longitude": 80.165511,
+    "note": "Exact Chaat Village, Khammam coordinates."
   },
   "services": [
     "Dine-in",
@@ -72,7 +74,7 @@
   "seo": {
     "siteUrl": "https://chaatvillagekhammam.example",
     "siteUrlConfirmed": false,
-    "homeTitle": "Chaat Village Khammam | Chaats, Street Food & Fast Food",
+    "homeTitle": "Chaat Village Khammam – Menu, Photos & Location",
     "homeDescription": "Discover Chaat Village in Khammam. Explore delicious chaats, pizzas, snacks, milkshakes, seasonal offers and a welcoming village-style dining experience.",
     "menuTitle": "Chaat Village Menu & Prices | Khammam",
     "menuDescription": "Explore the Chaat Village digital menu featuring chaats, pav bhaji, pizza, snacks, fried rice, milkshakes and more in Khammam."

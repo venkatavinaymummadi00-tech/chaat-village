@@ -7,6 +7,7 @@ import './styles/globals.css';
 import './styles/typography.css';
 import './styles/components.css';
 import './styles/responsive.css';
+import './styles/bamboo-mobile.css';
 
 const rootElement = document.getElementById('root');
 

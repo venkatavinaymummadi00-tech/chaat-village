@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import business from '../../data/business.json';
+import { IMAGES } from '../../data/assets';
 import { getGeneralWhatsAppUrl } from '../../utils/whatsapp';
 
 /**
@@ -23,8 +24,15 @@ export default function Footer() {
         <div className="footer-grid">
           <div>
             <Link to="/" className="brand-mark">
-              <span className="brand-mark__accent" aria-hidden="true" />
-              <span>{business.name}</span>
+              <span className="brand-mark__accent desktop-only" aria-hidden="true" />
+              <span className="desktop-only">{business.name}</span>
+              <img
+                src={IMAGES.logo.src}
+                alt={business.displayName}
+                className="brand-mark__logo mobile-only"
+                width="795"
+                height="634"
+              />
             </Link>
             <p className="footer-brand__tagline">{business.tagline}</p>
             <p className="footer-brand__desc">{business.shortDescription}</p>
@@ -54,6 +62,15 @@ export default function Footer() {
             <p className="footer-info">{business.address.landmark}</p>
             <p className="footer-info">
               {business.address.city}, {business.address.state} {business.address.postalCode}
+            </p>
+            <p className="footer-info">
+              <a
+                href={business.maps.verifiedPinUrl || business.maps.directionsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open in Google Maps
+              </a>
             </p>
             <p className="footer-info" style={{ marginTop: '0.75rem' }}>
               <a href={business.contact.phoneHref}>{business.contact.phoneDisplay}</a>

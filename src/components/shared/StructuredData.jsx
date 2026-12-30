@@ -27,6 +27,16 @@ export default function StructuredData() {
       postalCode: business.address.postalCode,
       addressCountry: 'IN',
     },
+    ...(business.maps.latitude && business.maps.longitude
+      ? {
+          geo: {
+            '@type': 'GeoCoordinates',
+            latitude: business.maps.latitude,
+            longitude: business.maps.longitude,
+          },
+          hasMap: business.maps.directionsUrl,
+        }
+      : {}),
     openingHoursSpecification: business.openingHours.map((slot) => ({
       '@type': 'OpeningHoursSpecification',
       dayOfWeek: slot.schemaDays,

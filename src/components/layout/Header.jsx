@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, MessageCircle } from 'lucide-react';
+import { Menu, X, MessageCircle, MapPin } from 'lucide-react';
 import business from '../../data/business.json';
 import content from '../../data/content.json';
 import { IMAGES } from '../../data/assets';
@@ -64,6 +64,17 @@ export default function Header() {
               height="634"
             />
           </Link>
+
+          <a
+            href={business.maps.verifiedPinUrl || business.maps.directionsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="site-header__location"
+            aria-label="Open Chaat Village, Khammam on Google Maps"
+          >
+            <MapPin size={14} aria-hidden="true" />
+            <span>Chaat Village, Khammam</span>
+          </a>
 
           <nav className="site-nav" aria-label="Primary navigation">
             {content.nav.links.map((link) => (

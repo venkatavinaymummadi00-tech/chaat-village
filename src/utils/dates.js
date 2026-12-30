@@ -49,3 +49,47 @@ export function formatValidityRange(offers = []) {
   if (!starts.length || !ends.length) return '';
   return `Valid ${formatIndianDate(starts[0])} to ${formatIndianDate(ends[ends.length - 1])}`;
 }
+
+/**
+ * Computes whether the restaurant is currently open in Indian Standard Time (IST / Asia/Kolkata)
+ * using the verified openingHours schedule from business.json.
+ */
+export function getOpenStatusIST(openingHours = [], referenceDate = new Date()) {
+  if (!Array.isArray(openingHours) || openingHours.length === 0) {
+    return null;
+  }
+
+  const weekday = new Intl.DateTimeFormat('en-US', {
+    timeZone: 'Asia/Kolkata',
+    weekday: 'long',
+  }).format(referenceDate);
+
+  const timeParts = new Intl.DateTimeFormat('en-GB', {
+    timeZone: 'Asia/Kolkata',
+    hour: '2-digit',
+    minute: '2-digit',
+    hour12: false,
+  }).formatToParts(referenceDate);
+
+  const hour = Number(timeParts.find((p) => p.type === 'hour')?.value ?? -1);
+  const minute = Number(timeParts.find((p) => p.type === 'minute')?.value ?? -1);
+  if (hour < 0 || minute < 0) return null;
+
+  const nowMinutes = hour * 60 + minute;
+  const todaySlot = openingHours.find(
+    (slot) => Array.isArray(slot.schemaDays) && slot.schemaDays.includes(weekday)
+  );
+  if (!todaySlot || !todaySlot.opens || !todaySlot.closes) return null;
+
+  const [openH, openM] = todaySlot.opens.split(':').map(Number);
+  const [closeH, closeM] = todaySlot.closes.split(':').map(Number);
+  const openMinutes = openH * 60 + openM;
+  const closeMinutes = closeH * 60 + closeM;
+
+  const isOpen = nowMinutes >= openMinutes && nowMinutes < closeMinutes;
+  return {
+    isOpen,
+    label: isOpen ? 'Open Now' : 'Closed Now',
+    todaySlot,
+  };
+}
