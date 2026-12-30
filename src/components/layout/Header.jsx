@@ -3,6 +3,7 @@ import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, MessageCircle } from 'lucide-react';
 import business from '../../data/business.json';
 import content from '../../data/content.json';
+import { IMAGES } from '../../data/assets';
 import { getGeneralWhatsAppUrl } from '../../utils/whatsapp';
 
 /**
@@ -56,7 +57,7 @@ export default function Header() {
         <div className="container site-header__inner">
           <Link to="/" className="brand-mark" aria-label={`${business.displayName} — Home`}>
             <img
-              src="/images/logo.jpg"
+              src={IMAGES.logo.src}
               alt={business.displayName}
               className="brand-mark__logo"
               width="795"

@@ -12,6 +12,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const distDir = path.join(rootDir, 'dist');
 const ssrDir = path.join(rootDir, 'dist-ssr');
+const basePath = process.env.VITE_BASE_PATH || '/';
+const normalizedBase = basePath.endsWith('/') ? basePath : `${basePath}/`;
 
 const business = JSON.parse(
   fs.readFileSync(path.join(rootDir, 'src', 'data', 'business.json'), 'utf8')
@@ -19,13 +21,15 @@ const business = JSON.parse(
 
 const routes = [
   {
-    url: '/',
+    url: normalizedBase,
+    isHome: true,
     outFile: path.join(distDir, 'index.html'),
     title: business.seo.homeTitle,
     description: business.seo.homeDescription,
   },
   {
-    url: '/menu',
+    url: `${normalizedBase}menu`,
+    isHome: false,
     outFile: path.join(distDir, 'menu', 'index.html'),
     title: business.seo.menuTitle,
     description: business.seo.menuDescription,
@@ -40,14 +44,14 @@ function escapeAttr(value) {
     .replace(/>/g, '&gt;');
 }
 
-function buildRouteHead({ title, description, url }) {
+function buildRouteHead({ title, description, isHome }) {
   const safeTitle = escapeAttr(title);
   const safeDesc = escapeAttr(description);
-  const ogImage = '/images/hero.jpg';
+  const ogImage = `${normalizedBase}images/hero.jpg`;
   return [
     `<title>${safeTitle}</title>`,
     `<meta name="description" content="${safeDesc}" />`,
-    `<meta property="og:type" content="${url === '/' ? 'restaurant' : 'website'}" />`,
+    `<meta property="og:type" content="${isHome ? 'restaurant' : 'website'}" />`,
     `<meta property="og:site_name" content="${escapeAttr(business.displayName)}" />`,
     `<meta property="og:title" content="${safeTitle}" />`,
     `<meta property="og:description" content="${safeDesc}" />`,
@@ -76,6 +80,9 @@ async function run() {
     fs.writeFileSync(route.outFile, html, 'utf8');
     console.log(`Prerendered ${route.url} -> ${path.relative(rootDir, route.outFile)}`);
   }
+
+  // Provide SPA fallback for static hosts like GitHub Pages.
+  fs.copyFileSync(path.join(distDir, 'index.html'), path.join(distDir, '404.html'));
 
   // Clean up temporary SSR build folder so dist/ stays clean.
   fs.rmSync(ssrDir, { recursive: true, force: true });

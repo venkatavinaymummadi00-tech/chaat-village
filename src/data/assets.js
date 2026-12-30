@@ -7,7 +7,27 @@
  * Illustrative editorial food images (replace with real kitchen photos when available): food/*.jpg.
  */
 
-export const IMAGES = {
+const BASE_URL = (typeof import.meta !== 'undefined' && import.meta.env?.BASE_URL) || '/';
+
+function withBase(obj) {
+  const out = {};
+  for (const [k, v] of Object.entries(obj)) {
+    if (v && typeof v === 'object') {
+      out[k] = typeof v.src === 'string'
+        ? { ...v, src: `${BASE_URL}${v.src.replace(/^\//, '')}` }
+        : withBase(v);
+    } else {
+      out[k] = v;
+    }
+  }
+  return out;
+}
+
+export const IMAGES = withBase({
+  logo: {
+    src: '/images/logo.jpg',
+    alt: 'Chaat Village',
+  },
   hero: {
     src: '/images/hero.jpg',
     alt: 'Warm bamboo interior of Chaat Village in Khammam lit by hanging woven wicker lamps',
@@ -314,7 +334,7 @@ export const IMAGES = {
       alt: 'Decadent Belgian Chocolate Milkshake with dark chocolate shavings',
     },
   },
-};
+});
 
 export const GALLERY_ITEMS = [
   { id: 'interior-01', ...IMAGES.interior01, span: 'wide' },

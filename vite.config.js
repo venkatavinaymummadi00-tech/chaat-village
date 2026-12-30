@@ -22,6 +22,7 @@ function cleanUrlsPreviewPlugin() {
 // Vite configuration for Chaat Village website.
 // Produces a clean static bundle in /dist that deploys directly to Vercel.
 export default defineConfig({
+  base: process.env.VITE_BASE_PATH || '/',
   plugins: [react(), cleanUrlsPreviewPlugin()],
   build: {
     outDir: 'dist',
