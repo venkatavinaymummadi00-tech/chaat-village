@@ -1,0 +1,88 @@
+{
+  "nav": {
+    "links": [
+      { "label": "Home", "to": "/" },
+      { "label": "Menu", "to": "/menu" },
+      { "label": "Our Village", "to": "/#our-village" },
+      { "label": "Offers", "to": "/#offers" },
+      { "label": "Contact", "to": "/#contact" }
+    ],
+    "whatsappCta": "WhatsApp Us"
+  },
+  "hero": {
+    "eyebrow": "YOUR FAVOURITE STREET FOOD DESTINATION",
+    "headingLine1": "Good Food.",
+    "headingLine2": "Great Moments.",
+    "description": "Discover delicious street food, familiar flavours and the warmth of a village-style experience in Khammam.",
+    "primaryCta": "Explore Menu",
+    "secondaryCta": "Visit Us"
+  },
+  "discovery": {
+    "eyebrow": "Explore by craving",
+    "heading": "Whatever you're craving.",
+    "description": "A little spicy, a little cheesy, and something delicious for every mood.",
+    "viewAllLabel": "Browse all 10 categories"
+  },
+  "favourites": {
+    "eyebrow": "From the kitchen",
+    "heading": "The flavours you come back for.",
+    "description": "From the first crispy bite to the last delicious sip.",
+    "ctaLabel": "View Full Menu"
+  },
+  "experience": {
+    "eyebrow": "Our Village",
+    "heading": "More than just a food stop.",
+    "lead": "Good food feels even better in good company.",
+    "body": "Chaat Village brings together familiar street food flavours and a relaxed village-inspired atmosphere. Bamboo interiors, warm lights and comfortable seating create a welcoming space to enjoy food, conversations and everyday moments.",
+    "highlights": [
+      "Bamboo interiors",
+      "Warm lighting",
+      "Village-style seating",
+      "Casual dining atmosphere"
+    ],
+    "ctaLabel": "Visit Us"
+  },
+  "offers": {
+    "eyebrow": "Seasonal Combos",
+    "heading": "More flavour. More happiness.",
+    "description": "Discover special combinations for your favourite cravings.",
+    "validityLabel": "Valid from 23 December 2026 to 16 January 2027",
+    "ctaLabel": "Enquire on WhatsApp"
+  },
+  "celebrations": {
+    "eyebrow": "Party Space",
+    "heading": "Make every moment delicious.",
+    "description": "Birthdays, friendly gatherings or a simple reason to celebrate — get in touch to explore our party space.",
+    "ctaLabel": "Enquire About Party Space"
+  },
+  "gallery": {
+    "eyebrow": "Inside Chaat Village",
+    "heading": "A little glimpse of our village.",
+    "description": "Real corners of our bamboo dining space, glowing wicker lamps and welcoming entrance in Khammam."
+  },
+  "contact": {
+    "eyebrow": "Visit Us",
+    "heading": "Your next favourite hangout.",
+    "description": "Come for the flavours. Stay for the moments.",
+    "directionsLabel": "Get Directions",
+    "callLabel": "Call Restaurant",
+    "whatsappLabel": "WhatsApp Enquiry",
+    "deliveryLabel": "Check Home Delivery"
+  },
+  "menuPage": {
+    "eyebrow": "Digital Menu",
+    "heading": "Find your favourite.",
+    "description": "From classic chaats to comforting favourites, explore the flavours of Chaat Village.",
+    "searchPlaceholder": "Search dishes or categories...",
+    "emptyTitle": "No matching dishes found",
+    "emptyDescription": "Try searching with another word or reset your filters to view the full menu.",
+    "resetLabel": "Clear filters"
+  },
+  "notFound": {
+    "eyebrow": "Page not found",
+    "heading": "We couldn't find that page.",
+    "description": "Let's take you back to the menu or our homepage so you can explore Chaat Village.",
+    "homeCta": "Back to Home",
+    "menuCta": "Explore Menu"
+  }
+}

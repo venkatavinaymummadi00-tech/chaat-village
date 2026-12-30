@@ -1,0 +1,88 @@
+{
+  "name": "CHAAT VILLAGE",
+  "displayName": "Chaat Village",
+  "tagline": "Chaat Karo. Chaat Khao.",
+  "secondaryTagline": "Gappe Karo. Gappe Khao.",
+  "city": "Khammam",
+  "state": "Telangana",
+  "country": "India",
+  "shortDescription": "Your neighbourhood destination for delicious street food and good moments in Khammam.",
+  "approxCostPerPerson": "₹150",
+  "prepTimeNote": "Every order takes approximately 20 minutes to prepare.",
+  "showPrepTimeNote": true,
+  "address": {
+    "line1": "H.No 4, SG Enclave 2-761/2",
+    "landmark": "Above Union Bank, Dwaraka Nagar / Kaviraj Nagar",
+    "city": "Khammam",
+    "state": "Telangana",
+    "postalCode": "507002",
+    "country": "India",
+    "full": "H.No 4, SG Enclave 2-761/2, above Union Bank, Dwaraka Nagar / Kaviraj Nagar, Khammam 507002"
+  },
+  "contact": {
+    "phoneDisplay": "+91 95024 19749",
+    "phoneHref": "tel:+919502419749",
+    "whatsappNumber": "919502419749",
+    "whatsappConfirmed": false
+  },
+  "openingHours": [
+    {
+      "days": "Monday – Friday",
+      "schemaDays": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "hours": "2:00 PM – 10:00 PM",
+      "opens": "14:00",
+      "closes": "22:00"
+    },
+    {
+      "days": "Saturday – Sunday",
+      "schemaDays": ["Saturday", "Sunday"],
+      "hours": "4:00 PM – 11:00 PM",
+      "opens": "16:00",
+      "closes": "23:00"
+    }
+  ],
+  "maps": {
+    "directionsUrl": "https://www.google.com/maps/search/?api=1&query=Chaat+Village+SG+Enclave+2-761%2F2+above+Union+Bank+Dwaraka+Nagar+Kaviraj+Nagar+Khammam+507002",
+    "verifiedPinUrl": "",
+    "note": "Address-based Google Maps search link used until the owner supplies the verified Google Business Profile pin."
+  },
+  "services": [
+    "Dine-in",
+    "Takeaway",
+    "Home delivery enquiries",
+    "Party space enquiries"
+  ],
+  "platforms": {
+    "swiggy": {
+      "label": "Swiggy",
+      "url": "",
+      "available": true
+    },
+    "zomato": {
+      "label": "Zomato",
+      "url": "",
+      "available": true
+    },
+    "instagram": {
+      "label": "Instagram",
+      "url": "",
+      "available": false
+    }
+  },
+  "seo": {
+    "siteUrl": "https://chaatvillagekhammam.example",
+    "siteUrlConfirmed": false,
+    "homeTitle": "Chaat Village Khammam | Chaats, Street Food & Fast Food",
+    "homeDescription": "Discover Chaat Village in Khammam. Explore delicious chaats, pizzas, snacks, milkshakes, seasonal offers and a welcoming village-style dining experience.",
+    "menuTitle": "Chaat Village Menu & Prices | Khammam",
+    "menuDescription": "Explore the Chaat Village digital menu featuring chaats, pav bhaji, pizza, snacks, fried rice, milkshakes and more in Khammam."
+  },
+  "whatsappMessages": {
+    "general": "Hi Chaat Village! I found your website and would like to know more about your restaurant.",
+    "menuItem": "Hi Chaat Village! I was exploring your website menu and wanted to enquire about {dishName}. Could you please confirm its availability?",
+    "offer": "Hi Chaat Village! I saw your {offerName} for ₹{price} on your website. Could you please share more details and confirm availability?",
+    "partySpace": "Hi Chaat Village! I am planning a celebration and would like to know about your party space, availability and pricing.",
+    "visit": "Hi Chaat Village! We are planning to visit your restaurant. Could you please share any relevant details?",
+    "delivery": "Hi Chaat Village! I would like to know whether home delivery is available in my area."
+  }
+}

@@ -1,0 +1,233 @@
+/* Responsive Layouts — Mobile First Refinements */
+
+@media (max-width: 1024px) {
+  .site-nav {
+    gap: 2px;
+  }
+
+  .site-nav__link {
+    padding: 10px 12px;
+    font-size: 0.8125rem;
+  }
+
+  .bento-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bento-tile--0,
+  .bento-directory {
+    grid-column: span 2;
+  }
+
+  .tasting-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .experience-layout,
+  .offers-layout,
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .experience-media {
+    max-width: 680px;
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .menu-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .site-nav,
+  .site-header__actions .btn {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --header-height: 68px;
+  }
+
+  .brand-mark__logo {
+    height: 48px;
+  }
+
+  body {
+    /* Space for compact mobile quick-action bar */
+    padding-bottom: 62px;
+  }
+
+  .hero {
+    min-height: clamp(500px, 76vh, 620px);
+  }
+
+  .hero__image {
+    object-position: 34% 45%;
+    transform: scale(1.06);
+    transform-origin: center;
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 300px;
+    margin-inline: auto;
+  }
+
+  .bento-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .bento-tile--0,
+  .bento-tile--1,
+  .bento-tile--2,
+  .bento-tile--3,
+  .bento-tile--4,
+  .bento-directory {
+    grid-column: span 1;
+    min-height: 230px;
+  }
+
+  .tasting-card {
+    grid-template-columns: 118px minmax(0, 1fr);
+    gap: var(--space-3);
+  }
+
+  .tasting-card__name {
+    font-size: 1rem;
+  }
+
+  .tasting-card__price {
+    font-size: 1.0625rem;
+  }
+
+  .celebrations-band__scrim {
+    background: linear-gradient(
+      to top,
+      rgba(16, 11, 7, 0.90) 0%,
+      rgba(16, 11, 7, 0.72) 100%
+    );
+  }
+
+  .experience-media {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .experience-media__secondary {
+    aspect-ratio: 4 / 3;
+  }
+
+  .experience-highlights {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .offer-row {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: var(--space-3) var(--space-4);
+  }
+
+  .offer-row__cta {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .gallery-item--0,
+  .gallery-item--1,
+  .gallery-item--2 {
+    grid-column: span 12;
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .gallery-item__caption {
+    opacity: 1;
+  }
+
+  .contact-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-1);
+  }
+
+  .contact-actions .btn {
+    flex: 1 1 140px;
+  }
+
+  .site-footer {
+    padding-bottom: 5.5rem;
+  }
+
+  .footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-8);
+  }
+
+  .floating-wa {
+    display: none;
+  }
+
+  .mobile-quick-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 95;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    background-color: var(--color-white);
+    border-top: 1px solid var(--color-border);
+    box-shadow: 0 -4px 16px rgba(23, 23, 23, 0.06);
+  }
+
+  .mobile-quick-bar__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    padding: 0.55rem 0.25rem;
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: var(--color-text);
+    min-height: 58px;
+  }
+
+  .mobile-quick-bar__item--accent {
+    background-color: var(--color-orange);
+    color: var(--color-white);
+  }
+}
+
+@media (max-width: 480px) {
+  .brand-mark__logo {
+    height: 44px;
+  }
+
+  .hero__eyebrow::before,
+  .hero__eyebrow::after {
+    display: none;
+  }
+
+  .hero__eyebrow {
+    letter-spacing: 0.12em;
+    font-size: 0.7rem;
+  }
+
+  .menu-item__thumb {
+    width: 64px;
+    height: 48px;
+  }
+
+  .menu-item__right {
+    gap: var(--space-2);
+  }
+}

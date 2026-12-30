@@ -1,0 +1,177 @@
+{
+  "currency": "₹",
+  "pricingNote": "Direct restaurant menu prices transcribed from the physical menu card. Subject to final owner confirmation before public launch.",
+  "categories": [
+    {
+      "id": "chaats",
+      "name": "Chaats",
+      "shortLabel": "Chaats",
+      "description": "Crisp puris, spiced ragada and tangy street-side classics.",
+      "featured": true,
+      "imageKey": "dahiPuri",
+      "aliases": ["chat", "chaat items"]
+    },
+    {
+      "id": "pav-items",
+      "name": "Pav Items",
+      "shortLabel": "Pav Items",
+      "description": "Warm buttered pav favourites, vada pav and aloo tikki.",
+      "featured": true,
+      "imageKey": "vadaPav",
+      "aliases": ["pav"]
+    },
+    {
+      "id": "snacks",
+      "name": "Snacks",
+      "shortLabel": "Snacks",
+      "description": "Crispy fries, nuggets and golden onion rings.",
+      "featured": true,
+      "imageKey": "snacksFries",
+      "aliases": ["starters", "sides", "snack"]
+    },
+    {
+      "id": "rolls",
+      "name": "Rolls",
+      "shortLabel": "Rolls",
+      "description": "Easy handheld veg and corn rolls.",
+      "featured": false,
+      "imageKey": "",
+      "aliases": ["roll", "wrap", "frankie"]
+    },
+    {
+      "id": "chicken-items",
+      "name": "Chicken Items",
+      "shortLabel": "Chicken Items",
+      "description": "Crispy chicken fingers, nuggets, popcorn and fried wings.",
+      "featured": false,
+      "imageKey": "chickenWings",
+      "aliases": ["chicken", "fried chicken"]
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "shortLabel": "Pizza",
+      "description": "Freshly baked veg, paneer, corn and chicken pizzas.",
+      "featured": true,
+      "imageKey": "paneerPizza",
+      "aliases": ["pizzas"]
+    },
+    {
+      "id": "sandwiches",
+      "name": "Sandwiches",
+      "shortLabel": "Sandwiches",
+      "description": "Toasted veg, paneer, corn, egg and chicken sandwiches.",
+      "featured": false,
+      "imageKey": "",
+      "aliases": ["sandwich", "toast", "grilled"]
+    },
+    {
+      "id": "manchurian",
+      "name": "Manchurian",
+      "shortLabel": "Manchurian",
+      "description": "Classic Indo-Chinese veg, egg and chicken manchurian.",
+      "featured": false,
+      "imageKey": "",
+      "aliases": ["chinese", "manchuria", "indo chinese"]
+    },
+    {
+      "id": "fried-rice",
+      "name": "Fried Rice",
+      "shortLabel": "Fried Rice",
+      "description": "Hearty veg, kaju, paneer, egg-free, chicken and prawns fried rice.",
+      "featured": false,
+      "imageKey": "vegFriedRice",
+      "aliases": ["rice", "friedrice", "chinese rice", "prawns"]
+    },
+    {
+      "id": "milkshakes",
+      "name": "Milkshakes & Drinks",
+      "shortLabel": "Milkshakes",
+      "description": "Chilled rose milk, classic thick shakes and chocolate favourites.",
+      "featured": true,
+      "imageKey": "mangoShake",
+      "aliases": ["shakes", "milkshake", "drinks", "beverages"]
+    }
+  ],
+  "items": [
+    { "id": "pani-puri", "name": "Pani Puri", "categoryId": "chaats", "price": 40, "dietary": "veg", "featured": true, "imageKey": "paniPuri", "available": true, "aliases": ["golgappa", "panipuri"] },
+    { "id": "masala-sukha-puri", "name": "Masala Sukha Puri", "categoryId": "chaats", "price": 60, "dietary": "veg", "featured": false, "imageKey": "masalaSukhaPuri", "available": true },
+    { "id": "dahi-puri", "name": "Dahi Puri", "categoryId": "chaats", "price": 70, "dietary": "veg", "featured": false, "imageKey": "dahiPuri", "available": true },
+    { "id": "bhel-puri", "name": "Bhel Puri", "categoryId": "chaats", "price": 100, "dietary": "veg", "featured": false, "imageKey": "bhelPuri", "available": true },
+    { "id": "ragada-regular", "name": "Ragada Regular", "categoryId": "chaats", "price": 50, "dietary": "veg", "featured": false, "imageKey": "ragadaRegular", "available": true },
+    { "id": "dahi-ragada", "name": "Dahi Ragada", "categoryId": "chaats", "price": 60, "dietary": "veg", "featured": false, "imageKey": "dahiRagada", "available": true },
+    { "id": "papadi-chaat", "name": "Papadi Chaat", "categoryId": "chaats", "price": 80, "dietary": "veg", "featured": false, "imageKey": "papadiChaat", "available": true, "aliases": ["papdi chat", "papadi chat"] },
+    { "id": "dahi-papadi-chaat", "name": "Dahi Papadi Chaat", "categoryId": "chaats", "price": 90, "dietary": "veg", "featured": false, "imageKey": "dahiPapadiChaat", "available": true, "aliases": ["dahi papdi chat"] },
+    { "id": "kachori-chaat", "name": "Kachori Chaat", "categoryId": "chaats", "price": 80, "dietary": "veg", "featured": false, "imageKey": "kachoriChaat", "available": true, "aliases": ["kachori chat"] },
+    { "id": "dahi-kachori-chaat", "name": "Dahi Kachori Chaat", "categoryId": "chaats", "price": 90, "dietary": "veg", "featured": false, "imageKey": "dahiKachoriChaat", "available": true, "aliases": ["dahi kachori chat"] },
+    { "id": "samosa-chaat", "name": "Samosa Chaat", "categoryId": "chaats", "price": 80, "dietary": "veg", "featured": false, "imageKey": "samosaChaat", "available": true, "aliases": ["samosa chat"] },
+    { "id": "dahi-samosa-chaat", "name": "Dahi Samosa Chaat", "categoryId": "chaats", "price": 90, "dietary": "veg", "featured": false, "imageKey": "dahiSamosaChaat", "available": true, "aliases": ["dahi samosa chat"] },
+
+    { "id": "pav-bhaji", "name": "Pav Bhaji", "categoryId": "pav-items", "price": 80, "dietary": "veg", "featured": true, "imageKey": "pavBhaji", "available": true },
+    { "id": "paneer-pav-bhaji", "name": "Paneer Pav Bhaji", "categoryId": "pav-items", "price": 90, "dietary": "veg", "featured": false, "imageKey": "paneerPavBhaji", "available": true },
+    { "id": "cheese-pav-bhaji", "name": "Cheese Pav Bhaji", "categoryId": "pav-items", "price": 90, "dietary": "veg", "featured": false, "imageKey": "cheesePavBhaji", "available": true },
+    { "id": "special-pav-bhaji", "name": "Special Pav Bhaji", "categoryId": "pav-items", "price": 100, "dietary": "veg", "featured": false, "imageKey": "specialPavBhaji", "available": true },
+    { "id": "extra-pav", "name": "Extra Pav", "categoryId": "pav-items", "price": 30, "dietary": "veg", "featured": false, "imageKey": "extraPav", "available": true },
+    { "id": "vada-pav", "name": "Vada Pav", "categoryId": "pav-items", "price": 80, "dietary": "veg", "featured": false, "imageKey": "vadaPav", "available": true },
+    { "id": "aloo-tikki", "name": "Aloo Tikki", "categoryId": "pav-items", "price": 80, "dietary": "veg", "featured": false, "imageKey": "alooTikki", "available": true },
+    { "id": "cheese-vada-pav", "name": "Cheese Vada Pav", "categoryId": "pav-items", "price": 90, "dietary": "veg", "featured": false, "imageKey": "cheeseVadaPav", "available": true },
+
+    { "id": "veg-nuggets", "name": "Veg Nuggets", "categoryId": "snacks", "price": 100, "dietary": "veg", "featured": false, "imageKey": "vegNuggets", "available": true },
+    { "id": "salt-french-fries", "name": "Salt French Fries", "categoryId": "snacks", "price": 100, "dietary": "veg", "featured": false, "imageKey": "saltFrenchFries", "available": true, "aliases": ["salted fries", "classic fries"] },
+    { "id": "peri-peri-fries", "name": "Peri Peri Fries", "categoryId": "snacks", "price": 120, "dietary": "veg", "featured": false, "imageKey": "snacksFries", "available": true, "aliases": ["periperi fries", "masala fries"] },
+    { "id": "onion-rings", "name": "Onion Rings", "categoryId": "snacks", "price": 120, "dietary": "veg", "featured": false, "imageKey": "onionRings", "available": true },
+
+    { "id": "veg-roll", "name": "Veg Roll", "categoryId": "rolls", "price": 100, "dietary": "veg", "featured": false, "imageKey": "vegRoll", "available": true },
+    { "id": "corn-roll", "name": "Corn Roll", "categoryId": "rolls", "price": 100, "dietary": "veg", "featured": false, "imageKey": "cornRoll", "available": true },
+
+    { "id": "chicken-fingers-6", "name": "Chicken Fingers (6)", "categoryId": "chicken-items", "price": 150, "dietary": "nonveg", "featured": false, "imageKey": "chickenFingers6", "available": true },
+    { "id": "chicken-nuggets-6", "name": "Chicken Nuggets (6)", "categoryId": "chicken-items", "price": 150, "dietary": "nonveg", "featured": false, "imageKey": "chickenNuggets6", "available": true },
+    { "id": "chicken-popcorn-100g", "name": "Chicken Popcorn (100g)", "categoryId": "chicken-items", "price": 150, "dietary": "nonveg", "featured": false, "imageKey": "chickenPopcorn100g", "available": true, "aliases": ["pop corn"] },
+    { "id": "chicken-popcorn-200g", "name": "Chicken Popcorn (200g)", "categoryId": "chicken-items", "price": 270, "dietary": "nonveg", "featured": false, "imageKey": "chickenPopcorn200g", "available": true, "aliases": ["pop corn"] },
+    { "id": "chicken-popcorn-300g", "name": "Chicken Popcorn (300g)", "categoryId": "chicken-items", "price": 370, "dietary": "nonveg", "featured": false, "imageKey": "chickenPopcorn300g", "available": true, "aliases": ["pop corn"] },
+    { "id": "chicken-fried-wings-4", "name": "Chicken Fried Wings (4 pcs)", "categoryId": "chicken-items", "price": 120, "dietary": "nonveg", "featured": false, "imageKey": "chickenFriedWings4", "available": true, "aliases": ["chicken wings"] },
+    { "id": "chicken-fried-wings-6", "name": "Chicken Fried Wings (6 pcs)", "categoryId": "chicken-items", "price": 180, "dietary": "nonveg", "featured": true, "displayName": "Chicken Wings", "imageKey": "chickenWings", "available": true, "aliases": ["chicken wings"] },
+
+    { "id": "veg-pizza", "name": "Veg Pizza", "categoryId": "pizza", "price": 150, "dietary": "veg", "featured": true, "imageKey": "vegPizza", "available": true },
+    { "id": "paneer-pizza", "name": "Paneer Pizza", "categoryId": "pizza", "price": 200, "dietary": "veg", "featured": false, "imageKey": "paneerPizza", "available": true },
+    { "id": "sweet-corn-pizza", "name": "Sweet Corn Pizza", "categoryId": "pizza", "price": 150, "dietary": "veg", "featured": false, "imageKey": "sweetCornPizza", "available": true },
+    { "id": "cheese-pizza", "name": "Cheese Pizza", "categoryId": "pizza", "price": 150, "dietary": "veg", "featured": false, "imageKey": "cheesePizza", "available": true },
+    { "id": "chicken-pizza", "name": "Chicken Pizza", "categoryId": "pizza", "price": 240, "dietary": "nonveg", "featured": false, "imageKey": "chickenPizza", "available": true },
+    { "id": "peri-peri-chicken-pizza", "name": "Peri Peri Chicken Pizza", "categoryId": "pizza", "price": 260, "dietary": "nonveg", "featured": false, "imageKey": "periPeriChickenPizza", "available": true, "aliases": ["periperi chicken pizza"] },
+
+    { "id": "veg-sandwich", "name": "Veg Sandwich", "categoryId": "sandwiches", "price": 70, "dietary": "veg", "featured": false, "imageKey": "vegSandwich", "available": true },
+    { "id": "paneer-sandwich", "name": "Paneer Sandwich", "categoryId": "sandwiches", "price": 100, "dietary": "veg", "featured": false, "imageKey": "paneerSandwich", "available": true },
+    { "id": "corn-sandwich", "name": "Corn Sandwich", "categoryId": "sandwiches", "price": 80, "dietary": "veg", "featured": false, "imageKey": "cornSandwich", "available": true },
+    { "id": "chicken-sandwich", "name": "Chicken Sandwich", "categoryId": "sandwiches", "price": 130, "dietary": "nonveg", "featured": false, "imageKey": "chickenSandwich", "available": true },
+    { "id": "crispy-creamy-egg-sandwich", "name": "Crispy & Creamy Egg Sandwich", "categoryId": "sandwiches", "price": 110, "dietary": "nonveg", "containsEgg": true, "featured": false, "imageKey": "crispyCreamyEggSandwich", "available": true, "aliases": ["egg sandwich"] },
+
+    { "id": "boiled-egg-manchurian", "name": "Boiled Egg Manchurian", "categoryId": "manchurian", "price": 180, "dietary": "nonveg", "containsEgg": true, "featured": false, "imageKey": "boiledEggManchurian", "available": true },
+    { "id": "egg-manchurian", "name": "Egg Manchurian", "categoryId": "manchurian", "price": 120, "dietary": "nonveg", "containsEgg": true, "featured": false, "imageKey": "eggManchurian", "available": true },
+    { "id": "veg-manchurian", "name": "Veg Manchurian", "categoryId": "manchurian", "price": 100, "dietary": "veg", "featured": false, "imageKey": "vegManchurian", "available": true },
+    { "id": "chicken-manchurian", "name": "Chicken Manchurian", "categoryId": "manchurian", "price": 200, "dietary": "nonveg", "featured": false, "imageKey": "chickenManchurian", "available": true },
+
+    { "id": "veg-fried-rice", "name": "Veg Fried Rice", "categoryId": "fried-rice", "price": 100, "dietary": "veg", "featured": true, "imageKey": "vegFriedRice", "available": true },
+    { "id": "corn-fried-rice", "name": "Corn Fried Rice", "categoryId": "fried-rice", "price": 120, "dietary": "veg", "featured": false, "imageKey": "cornFriedRice", "available": true },
+    { "id": "paneer-fried-rice", "name": "Paneer Fried Rice", "categoryId": "fried-rice", "price": 150, "dietary": "veg", "featured": false, "imageKey": "paneerFriedRice", "available": true },
+    { "id": "kaju-fried-rice", "name": "Kaju Fried Rice", "categoryId": "fried-rice", "price": 170, "dietary": "veg", "featured": false, "imageKey": "kajuFriedRice", "available": true, "aliases": ["cashew fried rice"] },
+    { "id": "paneer-kaju-mix-fried-rice", "name": "Paneer & Kaju Mix Fried Rice", "categoryId": "fried-rice", "price": 190, "dietary": "veg", "featured": false, "imageKey": "paneerKajuMixFriedRice", "available": true },
+    { "id": "manchurian-fried-rice", "name": "Manchurian Fried Rice", "categoryId": "fried-rice", "price": 110, "dietary": "veg", "featured": false, "imageKey": "manchurianFriedRice", "available": true },
+    { "id": "chicken-fried-rice", "name": "Chicken Fried Rice", "categoryId": "fried-rice", "price": 160, "dietary": "nonveg", "featured": false, "imageKey": "chickenFriedRice", "available": true },
+    { "id": "corn-kaju-mix-fried-rice", "name": "Corn Kaju Mix Fried Rice", "categoryId": "fried-rice", "price": 160, "dietary": "veg", "featured": false, "imageKey": "cornKajuMixFriedRice", "available": true },
+    { "id": "prawns-fried-rice", "name": "Prawns Fried Rice", "categoryId": "fried-rice", "price": 180, "dietary": "nonveg", "featured": false, "imageKey": "prawnsFriedRice", "available": true, "aliases": ["prawn", "shrimp"] },
+    { "id": "non-veg-mix-fried-rice", "name": "Non Veg Mix Fried Rice", "categoryId": "fried-rice", "price": 260, "dietary": "nonveg", "featured": false, "imageKey": "nonVegMixFriedRice", "available": true },
+    { "id": "veg-mixed-fried-rice", "name": "Veg Mixed Fried Rice", "categoryId": "fried-rice", "price": 150, "dietary": "veg", "featured": false, "imageKey": "vegMixedFriedRice", "available": true },
+
+    { "id": "rose-milk", "name": "Rose Milk", "categoryId": "milkshakes", "price": 100, "dietary": "veg", "featured": true, "imageKey": "roseMilk", "available": true },
+    { "id": "strawberry-shake", "name": "Strawberry", "categoryId": "milkshakes", "price": 120, "dietary": "veg", "featured": false, "imageKey": "strawberryShake", "available": true, "aliases": ["strawberry milkshake"] },
+    { "id": "black-currant-shake", "name": "Black Currant", "categoryId": "milkshakes", "price": 120, "dietary": "veg", "featured": false, "imageKey": "blackCurrantShake", "available": true, "aliases": ["black current", "blackcurrant milkshake"] },
+    { "id": "brownie-shake", "name": "Brownie Shake", "categoryId": "milkshakes", "price": 120, "dietary": "veg", "featured": false, "imageKey": "brownieShake", "available": true, "aliases": ["chocolate brownie"] },
+    { "id": "vanilla-kitkat", "name": "Vanilla KitKat", "categoryId": "milkshakes", "price": 120, "dietary": "veg", "featured": false, "imageKey": "vanillaKitkat", "available": true, "aliases": ["kit kat"] },
+    { "id": "mango-shake", "name": "Mango", "categoryId": "milkshakes", "price": 120, "dietary": "veg", "featured": false, "imageKey": "mangoShake", "available": true, "aliases": ["mango milkshake"] },
+    { "id": "butter-scotch", "name": "Butter Scotch", "categoryId": "milkshakes", "price": 129, "dietary": "veg", "featured": false, "imageKey": "butterScotch", "available": true, "needsPriceConfirmation": true, "aliases": ["butterscotch"] },
+    { "id": "oreo-chips", "name": "Oreo Chips", "categoryId": "milkshakes", "price": 120, "dietary": "veg", "featured": false, "imageKey": "oreoChips", "available": true, "aliases": ["oreo shake", "oreo milkshake"] },
+    { "id": "dry-fruits-shake", "name": "Dry Fruits", "categoryId": "milkshakes", "price": 170, "dietary": "veg", "featured": false, "imageKey": "dryFruitsShake", "available": true, "aliases": ["dry fruit shake"] },
+    { "id": "vanilla-chocolate", "name": "Vanilla Chocolate", "categoryId": "milkshakes", "price": 140, "dietary": "veg", "featured": false, "imageKey": "vanillaChocolate", "available": true },
+    { "id": "belgian-chocolate", "name": "Belgian Chocolate", "categoryId": "milkshakes", "price": 140, "dietary": "veg", "featured": false, "imageKey": "belgianChocolate", "available": true }
+  ]
+}

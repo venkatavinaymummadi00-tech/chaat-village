@@ -1,0 +1,59 @@
+{
+  "offers": [
+    {
+      "id": "street-food-combo",
+      "name": "Street Food Combo",
+      "price": 99,
+      "description": "Seasonal combo offer available for a limited period. Enquire on WhatsApp for availability.",
+      "image": "",
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-16",
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "id": "mumbai-combo",
+      "name": "Mumbai Combo",
+      "price": 149,
+      "description": "Seasonal combo offer available for a limited period. Enquire on WhatsApp for availability.",
+      "image": "",
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-16",
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "id": "chaat-delight",
+      "name": "Chaat Delight",
+      "price": 159,
+      "description": "Seasonal combo offer available for a limited period. Enquire on WhatsApp for availability.",
+      "image": "",
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-16",
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "id": "sandwich-combo",
+      "name": "Sandwich Combo",
+      "price": 189,
+      "description": "Seasonal combo offer available for a limited period. Enquire on WhatsApp for availability.",
+      "image": "",
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-16",
+      "approved": true,
+      "enabled": true
+    },
+    {
+      "id": "pizza-lover",
+      "name": "Pizza Lover",
+      "price": 219,
+      "description": "Seasonal combo offer available for a limited period. Enquire on WhatsApp for availability.",
+      "image": "",
+      "startDate": "2026-12-23",
+      "endDate": "2027-01-16",
+      "approved": true,
+      "enabled": true
+    }
+  ]
+}
